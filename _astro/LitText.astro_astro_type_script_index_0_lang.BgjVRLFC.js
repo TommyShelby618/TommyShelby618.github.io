@@ -1,0 +1,1 @@
+import{a as e,n as t,r as n,t as r}from"./scroll.ZsIA47B3.js";var i=document.querySelector(`[data-lt]`);if(i&&!r()){let r=[...i.querySelectorAll(`.lt-text span`)];i.classList.add(`live`),e(i,e=>{let i=t((e-.05)/.8)*(r.length+4);r.forEach((e,r)=>e.style.opacity=n(.16,1,t((i-r)/4)).toFixed(3))})}
